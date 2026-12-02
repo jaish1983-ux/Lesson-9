@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(130, 196, 253);
+    color: wheat;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.hero-name {
+    font-size: 60px;
+    font-weight: bold;
+    color: crimson;
+    text-shadow: 6px 6px aquamarine;
+
+}
+
+
+.tagline {
+  font-style: italic;
+  color: gold ;
+   text-transform: capitalize ;
+}
+
+.label {
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: greenyellow;
+}
+
+.weakness {
+   text-decoration: line-through;
+   color: lightcoral; 
+}
+
+
+.badge {
+    display: inline-block;
+    font-size: 28px;
+    font-weight: bold;
+    color: violet;
+    transform: rotate(45deg);
+}
+
+.made by {
+    color: lightsalmon;
+    font-style: italic;
+}
